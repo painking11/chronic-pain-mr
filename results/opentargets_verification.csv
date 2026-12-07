@@ -1,0 +1,4 @@
+gene,approved_name,target_classes,n_direct_drugs,drugs,query_date,resource
+ILRUN,inflammation and lipid regulator with UBA-like and NBR1-like domains,,0,,2026-12-06,Open Targets Platform GraphQL API
+TRAF3,TNF receptor associated factor 3,,0,,2026-12-06,Open Targets Platform GraphQL API
+NLRX1,NLR family member X1,,0,,2026-12-06,Open Targets Platform GraphQL API

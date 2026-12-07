@@ -1,0 +1,4 @@
+gene,corrected_class,is_kinase,direct_drug,note,resources,query_date
+ILRUN,炎症与脂质调节因子（含UBA样/NBR1样结构域）,否,无（Open Targets count=0）,DGIdb无类别无药物，新颖靶点,Open Targets Platform GraphQL; ChEMBL (temsirolimus CHEMBL1201182); DGIdb 5.0,2026-12-06
+TRAF3,TNF受体相关因子3；RING型E3泛素连接酶/接头蛋白,否（移除DGIdb的KINASE标签）,无（Open Targets count=0）,TRAF3是接头蛋白，具E3连接酶活性，非激酶,Open Targets Platform GraphQL; ChEMBL (temsirolimus CHEMBL1201182); DGIdb 5.0,2026-12-06
+NLRX1,NLR家族成员X1（NOD样受体）,否（移除DGIdb的KINASE标签）,无（Open Targets count=0）,temsirolimus是FKBP12/mTOR抑制剂(ChEMBL CHEMBL1201182)，与NLRX1无关，应移除,Open Targets Platform GraphQL; ChEMBL (temsirolimus CHEMBL1201182); DGIdb 5.0,2026-12-06

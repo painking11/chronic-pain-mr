@@ -1,0 +1,18 @@
+gene,model,exposure,conditional_F,estimate,mvmr_Q,mvmr_Q_df,mvmr_Q_p,n_snp,K_exposures,identification
+ILRUN,Full: BMI+Height+Smoking+Edu,Expression,1605.9580410296044,0.005600015718582498,,0,,5,5,just-identified
+ILRUN,Full: BMI+Height+Smoking+Edu,BMI,0.4838931760212071,0.12228755602856205,,0,,5,5,just-identified
+ILRUN,Full: BMI+Height+Smoking+Edu,Height,0.5248817844955103,0.3736700813502856,,0,,5,5,just-identified
+ILRUN,Full: BMI+Height+Smoking+Edu,Smoking,0.05325397552271748,1.7578373561233316,,0,,5,5,just-identified
+ILRUN,Full: BMI+Height+Smoking+Edu,Education,0.0432846411476083,-0.6498202286087058,,0,,5,5,just-identified
+TRAF3,BMI+Height,Expression,52.21984319165721,-0.04930987237873013,,0,,3,3,just-identified
+TRAF3,BMI+Height,BMI,0.0035064318221349703,9.188161908677994,,0,,3,3,just-identified
+TRAF3,BMI+Height,Height,9.80063741154412e-06,173.72100900425448,,0,,3,3,just-identified
+TRAF3,Smoking+Edu,Expression,23069.800739257724,0.026667046811206165,,0,,3,3,just-identified
+TRAF3,Smoking+Edu,Smoking,0.3741699289246074,0.8755210570064763,,0,,3,3,just-identified
+TRAF3,Smoking+Edu,Education,6.916359571897551,0.009606115530990878,,0,,3,3,just-identified
+TRAF3,BMI+Lymphocyte,Expression,22920.035901229396,0.02672357066496202,,0,,3,3,just-identified
+TRAF3,BMI+Lymphocyte,BMI,38.69417030289571,-0.038876492290493996,,0,,3,3,just-identified
+TRAF3,BMI+Lymphocyte,Lymphocyte,8.841514221339096,-0.1829010418491986,,0,,3,3,just-identified
+TRAF3,Height+Lymphocyte,Expression,22963.33922221168,0.02640321721742489,,0,,3,3,just-identified
+TRAF3,Height+Lymphocyte,Height,0.1091604980659102,0.7319427072658484,,0,,3,3,just-identified
+TRAF3,Height+Lymphocyte,Lymphocyte,8.9239616751593,-0.18213042069923052,,0,,3,3,just-identified

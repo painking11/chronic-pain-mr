@@ -1,0 +1,5 @@
+维度,Cui2025,本研究
+核心靶点,KLC1、LANCL1（血浆，基因+蛋白双重验证）,ILRUN、TRAF3、NLRX1（与Cui无重叠），ILRUN为无任何药物的全新靶点
+数据资源,基因表达+蛋白丰度QTL组合,"MetaBrain全16,758基因无偏扫描(56,894 cis-eQTL)+eQTLGen血液"
+特色分析,TWAS、MR-PheWAS、PPI、单细胞,SMR+HEIDI、MR-PRESSO离群、独立小胶质eQTL、MVMR多协变量、功能富集
+共同基础,Johnston2019 MCP GWAS,同一MCP GWAS，但证据链与候选基因不同
